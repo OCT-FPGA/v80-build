@@ -51,8 +51,8 @@ VITIS_BASE_PATH="$BASE_DIR/Xilinx/2025.1/Vitis"
 
 mount_filesystems
 setup_licenseserver
-install_pkg
-install_libs
+#install_pkg
+#install_libs
 
 bash -c "echo 'source $VITIS_BASE_PATH/settings64.sh' >> /etc/profile"
 bash -c "echo 'export XILINXD_LICENSE_FILE=2100@octlm' >> /etc/profile"
